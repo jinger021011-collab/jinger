@@ -1,0 +1,6 @@
+node_modules
+dist
+.pnpm-store
+preview-*.png
+.DS_Store
+*.local
