@@ -76,7 +76,7 @@ const experienceData = [
   {
     id: 'work-ai-ops',
     type: '工作经历',
-    period: '2024.03 - 至今',
+    period: '2024.7-2026.7',
     title: 'AI 产品运营',
     orgLabel: '公司',
     org: '上海市大数据股份有限公司',
@@ -131,7 +131,7 @@ const projects = [
     title: 'AI 政务智能体「申小助」',
     subtitle: '从 0 到 1 的 AI 助手产品设计与运营增长',
     image: '/assets/project-ai-assistant.png',
-    period: '2024.09 - 至今',
+    period: '2024.09-2025.11',
     tags: ['Dify', 'RAG 知识库', 'Prompt 设计', 'Agent 工作流'],
     summary:
       '基于大模型技术构建政务助手，为用户提供智能问答、政策解读、公文写作与会议纪要生成服务。',
@@ -180,7 +180,7 @@ const projects = [
     title: '虹口区一网通办增长运营项目',
     subtitle: '区域网办率增长与市民云旗舰店运营',
     image: '/assets/project-growth.png',
-    period: '2025.10 - 至今',
+    period: '2025.10-2026.07',
     tags: ['用户增长', '活动运营', '品牌内容', 'PRD 协同'],
     summary:
       '负责随申办市民云虹口区旗舰店及一网通办整体运营，围绕区域网办率、服务接入与品牌触达推进增长。',
@@ -710,7 +710,7 @@ function App() {
             <h1>
               靳慧
               <span>
-                2年<strong>AI 产品及数字化运营</strong>经验
+                2年<strong>AI产品及活动运营</strong>经验
               </span>
             </h1>
             <p>
